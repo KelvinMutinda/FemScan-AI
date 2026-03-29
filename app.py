@@ -6,6 +6,10 @@ Entry point. Handles page routing and the landing hero.
 Run:
     streamlit run app.py
 """
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import sys
 from pathlib import Path
 
